@@ -847,37 +847,383 @@ footer {
    INFORMAÇÕES DOS CARTÕES
 ======================================== */
 
-.texto-professora h2,
-.texto-aluno h2 {
-    color: white;
-    font-size: 24px;
-    margin-bottom: 20px;
+
+/* ========================================
+   RESPONSIVIDADE - TABLETS E CELULARES
+======================================== */
+
+@media (max-width: 800px) {
+
+    /* CABEÇALHO */
+    header {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 0;
+        padding: 10px 14px;
+    }
+
+
+    /* QUEM SOMOS */
+    .container-quem-somos {
+        flex-direction: column;
+        align-items: center;
+        margin: 30px auto;
+        padding: 20px;
+        gap: 25px;
+    }
+
+    .imagem-quem-somos {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .imagem-quem-somos video {
+        height: 400px;
+    }
+
+    .quem-somos {
+        width: 100%;
+        padding: 25px;
+    }
+
+
+    /* APRENDIZADOS */
+    #aprendizado {
+        padding: 50px 20px;
+        margin-top: 0;
+    }
+
+    .titulo-aprendizado {
+        margin-bottom: 35px;
+    }
+
+    .linha-tempo::before {
+        left: 12px;
+    }
+
+    .item-tempo {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px 0 20px 40px;
+        gap: 15px;
+        min-height: auto;
+    }
+
+    .conteudo-tempo,
+    .midia-tempo {
+        width: 100%;
+    }
+
+    /* Texto sempre primeiro */
+    .item-tempo:nth-child(odd) .conteudo-tempo,
+    .item-tempo:nth-child(even) .conteudo-tempo {
+        order: 1;
+        text-align: left;
+    }
+
+    /* Imagem sempre depois */
+    .item-tempo:nth-child(odd) .midia-tempo,
+    .item-tempo:nth-child(even) .midia-tempo {
+        order: 2;
+    }
+
+    .item-tempo::after {
+        left: 12px;
+        top: 30px;
+        transform: translate(-50%, 0);
+    }
+
+    .midia-tempo img {
+        height: 220px;
+    }
+
+    .titulo-aprendizado h1 {
+        font-size: 27px;
+    }
+
+    .conteudo-tempo h2 {
+        font-size: 19px;
+    }
+
+
+    /* PROJETOS */
+    #projetos {
+        margin: 35px 20px;
+    }
+
+    .projeto-container {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .projeto-texto {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .projeto-midia {
+        width: 100%;
+    }
+
+    #projetos h1 {
+        font-size: 27px;
+    }
+
+    #projetos hr {
+        width: 60%;
+    }
+
+
+    /* CARROSSEL */
+    .carrossel {
+        width: 100%;
+        max-width: 100%;
+        height: 280px;
+        margin: 20px auto;
+    }
+
+
+    /* PROFESSORA E ALUNO */
+    .sobre-nos {
+        padding: 40px 5%;
+    }
+
+    .sobre-nos h1 {
+        font-size: 27px;
+    }
+
+    .sobre-nos hr {
+        width: 60%;
+        margin-bottom: 35px;
+    }
+
+    .container-professora,
+    .container-aluno {
+        flex-direction: column;
+        gap: 20px;
+        margin-bottom: 40px;
+    }
+
+    .imagem-professora,
+    .imagem-aluno,
+    .texto-professora,
+    .texto-aluno {
+        width: 100%;
+    }
+
+    /* Texto primeiro, imagem depois */
+    .container-professora .texto-professora,
+    .container-aluno .texto-aluno {
+        order: 1;
+    }
+
+    .container-professora .imagem-professora,
+    .container-aluno .imagem-aluno {
+        order: 2;
+    }
+
+    .imagem-professora img,
+    .imagem-aluno img {
+        height: 350px;
+    }
+
+    .texto-professora,
+    .texto-aluno {
+        padding: 25px;
+    }
+
 }
 
-.texto-professora p,
-.texto-aluno p {
-    color: white;
-    line-height: 1.7;
-}
-.texto-aluno a{
-    text-decoration: none;
-    
-    display: inline-block;
 
-    background-color: #0d066e;
-    color: white;
+/* ========================================
+   RESPONSIVIDADE - CELULARES
+======================================== */
 
-    padding: 10px 20px;
-    text-decoration: none;
-    border-radius: 4px;
+@media (max-width: 600px) {
 
-    transition: background-color 0.3s ease,
-                transform 0.3s ease;
+    /* CABEÇALHO */
+    .logo img {
+        width: 200px;
+        max-width: 100%;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 9px 11px;
+    }
+
+
+    /* QUEM SOMOS */
+    .container-quem-somos {
+        padding: 15px;
+        margin: 20px auto;
+        gap: 20px;
+    }
+
+    .imagem-quem-somos video {
+        height: 330px;
+    }
+
+    .quem-somos {
+        padding: 20px;
+        border-radius: 25px;
+    }
+
+
+    /* APRENDIZADOS */
+    #aprendizado {
+        padding: 40px 15px;
+    }
+
+    .titulo-aprendizado h1 {
+        font-size: 24px;
+    }
+
+    .titulo-aprendizado p {
+        font-size: 14px;
+    }
+
+    .conteudo-tempo {
+        padding: 18px;
+    }
+
+    .conteudo-tempo h2 {
+        font-size: 18px;
+    }
+
+    .conteudo-tempo p {
+        font-size: 14px;
+    }
+
+    .midia-tempo img {
+        height: 190px;
+    }
+
+
+    /* PROJETOS */
+    #projetos {
+        margin: 30px 15px;
+    }
+
+    #projetos h1 {
+        font-size: 24px;
+    }
+
+    #projetos hr {
+        width: 75%;
+    }
+
+    .projeto-texto {
+        padding: 20px;
+    }
+
+
+    /* CARROSSEL */
+    .carrossel {
+        height: 240px;
+        margin: 15px auto;
+    }
+
+    .legenda {
+        padding: 20px 15px;
+    }
+
+    .legenda h3 {
+        font-size: 16px;
+    }
+
+    .legenda p {
+        font-size: 12px;
+    }
+
+    .seta {
+        padding: 9px;
+    }
+
+    .indicadores {
+        gap: 8px;
+    }
+
+    .ponto {
+        width: 8px;
+        height: 8px;
+    }
+
+
+    /* PROFESSORA E ALUNO */
+    .sobre-nos {
+        padding: 30px 15px;
+    }
+
+    .sobre-nos h1 {
+        font-size: 24px;
+    }
+
+    .sobre-nos hr {
+        width: 75%;
+        margin-bottom: 30px;
+    }
+
+    .texto-professora,
+    .texto-aluno {
+        padding: 20px;
+        border-radius: 22px;
+    }
+
+    .texto-professora h2,
+    .texto-aluno h2 {
+        font-size: 21px;
+    }
+
+    .texto-professora p,
+    .texto-aluno p {
+        font-size: 14px;
+    }
+
+    .imagem-professora img,
+    .imagem-aluno img {
+        height: 260px;
+        border-radius: 20px;
+    }
+
+
+    /* BOTÕES SOCIAIS */
+    .links-sociais {
+        gap: 10px;
+    }
+
+    .botao-social {
+        padding: 10px 14px;
+        font-size: 14px;
+    }
+
+    .botao-social svg {
+        width: 19px;
+        height: 19px;
+    }
+
+
+    /* RODAPÉ */
+    footer {
+        padding: 18px 12px;
+        font-size: 13px;
+    }
+
 }
-.texto-aluno a:hover{
-     background-color: #f4f4f4;
-    color: #0055ff;
-}
+
 
 /* ========================================
    RESPONSIVIDADE
