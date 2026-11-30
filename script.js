@@ -102,3 +102,15 @@ document.querySelectorAll(".slide video").forEach(video => {
 
 // Inicia o carrossel na primeira imagem
 mostrarImagem(0);
+
+const videoQuemSomos = document.querySelector(
+    ".imagem-quem-somos video"
+);
+
+if (videoQuemSomos) {
+    videoQuemSomos.addEventListener("ended", function() {
+        videoQuemSomos.pause();
+        videoQuemSomos.currentTime = 0;
+        videoQuemSomos.load();
+    });
+}
