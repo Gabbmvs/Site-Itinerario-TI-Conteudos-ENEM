@@ -121,17 +121,19 @@ nav a:hover{
 ================================= */
 
 .card {
-    
     position: relative;
     isolation: isolate;
     overflow: hidden;
 
     background-color: white;
-    padding: 25px;
-    width: 700px;
+    padding: 30px;
+
+    flex: 1 1 280px;
+    max-width: 450px;
+    min-width: 0;
 
     border: 1px solid #00000028;
-    border-radius: 5px;
+    border-radius: 8px;
 
     transition: transform 0.3s ease,
                 box-shadow 0.3s ease;
@@ -592,6 +594,65 @@ footer {
         width: 100%;
         max-width: 100%;
         aspect-ratio: 16 / 9;
+    }
+
+}
+/* ==============================
+   RESPONSIVIDADE DOS CARDS
+================================= */
+
+@media (max-width: 800px) {
+
+    .disciplinas {
+        padding: 40px 25px;
+    }
+
+    .container {
+        gap: 25px;
+    }
+
+    .card {
+        flex: 1 1 100%;
+        width: 100%;
+        max-width: 550px;
+        padding: 30px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .disciplinas {
+        padding: 40px 15px;
+    }
+
+    .disciplinas h2 {
+        margin-bottom: 30px;
+    }
+
+    .container {
+        gap: 25px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: none;
+        padding: 30px 25px;
+    }
+
+    .card h3 {
+        font-size: 20px;
+        margin-bottom: 18px;
+    }
+
+    .card p {
+        font-size: 15px;
+        line-height: 1.7;
+        margin-bottom: 25px;
+    }
+
+    .card a {
+        padding: 12px 20px;
     }
 
 }
